@@ -203,6 +203,9 @@ export default function Home() {
             </span>
           </div>
           <div className="flex items-center gap-5">
+            <a href="/dashboard" className="text-text-secondary hover:text-cyan transition-colors text-sm font-medium font-mono tracking-wide">
+              Dashboard
+            </a>
             <a href="https://x.com/eveosdev" target="_blank" rel="noopener noreferrer" className="text-text-secondary hover:text-text-primary transition-colors text-sm font-medium">
               𝕏
             </a>
